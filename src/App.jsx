@@ -11,7 +11,7 @@ import { AuthProvider } from "./context/AuthContext";
 import { FavoritesProvider } from "./context/FavoritesContext";
 import Favorite from "./pages/Favorite";
 import AlldetailspageM from "./components/AlldetailspageM/AlldetailspageM";
-
+import PopularMovies from "./pages/PopularMovies"
 
 export const UserContext = createContext();
 
@@ -47,8 +47,8 @@ function App() {
         {/* <Route path="/details/:id" element={<AlldetailspageM />} /> */}
       
 <Route path="/details/:media_type/:id" element={<AlldetailspageM />} />
-
-        <Route path="/favorite" element={<Favorite/>} />
+        <Route path="/popular" element={<PopularMovies />} />
+        <Route path="/favorite" element={<div><Header /> <Favorite/></div>} />
       </Routes>
       </FavoritesProvider>
       </AuthProvider>

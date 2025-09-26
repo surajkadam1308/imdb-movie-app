@@ -25,7 +25,7 @@ const Header = () => {
   const account = "2425526";
   const navigate = useNavigate();
   const menuItems = [
-    { label: "Movies", route: "/movies" },
+    { label: "Movies", route: "/popular" },
     { label: "TV Shows", route: "/tv-shows" },
     { label: "People", route: "/people" },
     { label: "favorite", route: "/favorite" },
